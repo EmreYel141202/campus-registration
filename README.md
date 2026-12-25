@@ -1,5 +1,7 @@
 # Campus Registration
 
+**Joint project by [Emre Yel](https://github.com/EmreYel141202) and [Beril Akoğuz](https://github.com/berilakoguz).**
+
 A console-based university registration system with prerequisite checks, timetable conflict detection, grading and tuition strategies.
 
 ## Walk through an enrollment
